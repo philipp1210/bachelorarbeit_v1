@@ -1,0 +1,80 @@
+\documentclass[12pt,a4paper]{article}
+
+% Sprache & Umlaute (inputenc ist nicht mehr nötig!)
+\usepackage[english]{babel}
+\usepackage{csquotes}
+
+% Layout & Abstände (besser als manuelles \setlength)
+\usepackage[margin=1in]{geometry}
+\usepackage[skip=0.5em]{parskip} 
+
+% Grafiken & Tabellen
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+
+% Bibliografie (dein Block, absolut korrekt!)
+\usepackage[
+  backend=biber,
+  style=apa,
+  natbib=true,
+  backref=true,
+  sorting=nyt,
+  sortcites=true
+]{biblatex}
+\addbibresource{literature.bib}
+
+\usepackage{hyperref}
+\hypersetup{
+    hidelinks,         % Entfernt alle farbigen Rahmen und Farben
+    breaklinks=true    % Erlaubt Zeilenumbrüche in Links
+}
+
+% IMMER ALS LETZTES LADEN (außer ganz wenige Ausnahmen)
+\usepackage[colorlinks=true, allcolors=blue]{hyperref} 
+
+
+
+\title{Koexistenz statt Substitution? Eine konzeptionelle Analyse der Informationsfunktionen generativer KI-Systeme im Vergleich zu klassischen Suchmaschinen}
+\author{
+Philipp Ziegler
+}
+\date{2026\\Lecturer: Dr. Johannes Sedlmeir}
+
+
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+Konversationelle, generative KI-Systeme wie ChatGPT stellen im Vergleich zu klassischen Suchmaschinen wie Google unterschiedliche Informationsfunktionen für die Informationsgewinnung aus dem Internet im Kontext der Wissensarbeit dar. Welche expliziten Unterschiede bestehen und welche Implikationen sich daraus ergeben, soll in der folgenden Arbeit herausgearbeitet werden.
+\end{abstract}
+
+\textbf{Keywords:} Generative KI, Suchmaschinen, Wissensarbeit, Informationsfunktionen
+
+
+\vspace{2cm}
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.3\textwidth]{mail-icon-brief-mit-schloss-geschuetzter-vektorillustration-auf-weissen-hintergrundkontakten_394307-5704-1219021892.jpg} 
+\end{figure}
+
+
+\newpage
+\tableofcontents
+\newpage
+
+%Normalerweise input, includeonly lässt teile raus
+\includeonly{01_Einleitung}
+\input{02_Theoretische_Grundlagen}
+\input{03_Methodik}
+\input{04_Analyse}
+\input{05_Diskussion}
+\input{06_Fazit}
+\clearpage
+
+\newpage
+\printbibliography
+
+\end{document}
